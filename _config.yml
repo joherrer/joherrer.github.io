@@ -1,0 +1,38 @@
+# Site settings
+
+title: Jose Herrera | Software Engineer
+person_name: Jose Herrera
+site_name: joherrer
+
+description: >-
+  Software engineer specialising in AI/ML, with experience building full-stack
+  applications using Java, Python, and modern frontend frameworks.
+
+default_og_image: /assets/img/profile/developer-og.jpg
+
+baseurl: ""
+url: "https://joherrer.com"
+
+github_username: joherrer
+
+markdown: kramdown
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - .DS_Store
+  - .sass-cache/
+  - .jekyll-cache/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - template/
+  - vendor/
+
+permalink: pretty
+
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
