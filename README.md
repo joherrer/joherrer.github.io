@@ -57,10 +57,10 @@ Powered by **Jekyll**, fully compatible with **GitHub Pages**.
 │   └── project-details.html
 ├── _projects/
 │   ├── asteroids.md
-│   ├── blockchain.md
 │   ├── cashcards.md
 │   ├── forecast.md
 │   ├── portfolio.md
+│   ├── rainbow.md
 │   └── stocks.md
 ├── assets/
 │   ├── css/

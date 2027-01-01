@@ -1,5 +1,5 @@
 ---
-order: 6
+order: 5
 layout: project-details
 title: Portfolio Website
 subtitle: Website

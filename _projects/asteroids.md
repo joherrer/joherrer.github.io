@@ -1,5 +1,5 @@
 ---
-order: 2
+order: 6
 layout: project-details
 title: Asteroids
 subtitle: Desktop Game
